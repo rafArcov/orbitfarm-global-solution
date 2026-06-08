@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(180deg, #07111f, #0d1117);
+  color: white;
+}
+
+.container {
+  max-width: 1000px;
+  margin: auto;
+  padding: 40px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+}
+
+.search-area {
+  margin-top: 25px;
+}
+
+input {
+  padding: 12px;
+  width: 300px;
+  border-radius: 10px;
+  border: none;
+}
+
+button {
+  padding: 12px 20px;
+  margin-left: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  transform: scale(1.03);
+}
+
+.weather-card {
+  margin-top: 30px;
+  background: #161b22;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.info-box {
+  background: #0f1722;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.section {
+  margin-top: 25px;
+  background: #0f1722;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.risk-low {
+  color: #00ff7f;
+  font-weight: bold;
+}
+
+.risk-medium {
+  color: #ffd700;
+  font-weight: bold;
+}
+
+.risk-high {
+  color: #ff5555;
+  font-weight: bold;
+}
+
+.footer {
+  margin-top: 40px;
+  opacity: 0.7;
+  font-size: 0.9rem;
+}
